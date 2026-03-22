@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-coffee: #1a0f0a;
+  --accent-caramel: #c68a3a;
+  --text-cream: #f5f1eb;
+}
+
+body {
+  color: var(--text-cream);
+  background-color: var(--bg-coffee);
+  overflow-x: hidden;
+}
+
+/* Hide scrollbar for a cleaner cinematic feel */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
